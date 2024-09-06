@@ -1,5 +1,5 @@
-| Id | Descrição           | Entrada             | Saída             | Pré-condições              |
-| ------------------- | ------------------- | ----------------- | -------------------------- |
+| Id | Descrição           | Entrada             | Saída             | Pré-condições            | 
+|---- | ------------------- | ------------------- | ----------------- | -------------------------- |
 | RF01   | Cadastro de doadores e ONGs                | Dados pessoais e informações da ONG          | Perfil criado                                | Usuário não deve ter um cadastro pré-existente |
 | RF02   | Listagem de necessidades pelas ONGs        | Tipos de necessidade (alimentos, roupas etc.)| Necessidades publicadas no perfil da ONG     | ONG cadastrada                               |
 | RF03   | Doações diretas                            | Valor da doação ou itens a serem doados      | Confirmação da doação                        | ONG com necessidade publicada                |
